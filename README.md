@@ -20,7 +20,8 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
   <img alt="Seaborn" src="https://img.shields.io/badge/-Seaborn-4c8caf?style=flat-square&logoColor=white" />
   <img alt="Jupyter" src="https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
   <img alt="Power BI" src="https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img alt="My SQL" src="https://img.shields.io/badge/-MYSQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img alt="Excel" src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+  <img alt="MYSQL Server" src="https://img.shields.io/badge/-MYSQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
@@ -43,7 +44,6 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
       <td>Python, Matplotlib, Seaborn</td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/airline_flights_analysis?style=flat-square&labelColor=343b41"/></td>
     </tr>
-    
   </tbody>
 </table>
 
@@ -57,6 +57,3 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
 ---
 
 <p align="center">Thanks for stopping by! ⭐ Feel free to explore my repositories.</p>
-
-- ⚡ Fun fact: ...
--->
