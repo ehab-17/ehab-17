@@ -43,18 +43,7 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
       <td>Python, Matplotlib, Seaborn</td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/airline_flights_analysis?style=flat-square&labelColor=343b41"/></td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/ehab-17/YOUR-REPO"><b>Project Name</b></a></td>
-      <td>One line about the problem and the result</td>
-      <td>Power BI, SQL Server</td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/YOUR-REPO?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ehab-17/YOUR-REPO"><b>Project Name</b></a></td>
-      <td>One line about the problem and the result</td>
-      <td>Python, SQL</td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/YOUR-REPO?style=flat-square&labelColor=343b41"/></td>
-    </tr>
+    
   </tbody>
 </table>
 
