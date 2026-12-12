@@ -21,7 +21,7 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
   <img alt="Jupyter" src="https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
   <img alt="Power BI" src="https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img alt="Excel" src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-  <img alt="MYSQL Server" src="https://img.shields.io/badge/-MYSQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img alt="SQL Server" src="https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
@@ -43,6 +43,12 @@ I'm **Ehab Abdullah**, a **Data Analyst** who turns raw data into clear insights
       <td>Dashboard exploring flight prices, with route heatmaps and price comparisons</td>
       <td>Python, Matplotlib, Seaborn</td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/airline_flights_analysis?style=flat-square&labelColor=343b41"/></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/ehab-17/agricluture_dataset_analysis"><b>Agriculture Water &amp; Productivity Dashboard</b></a></td>
+      <td>Analysis of 50 farms comparing water use and yield across crops and irrigation types</td>
+      <td>Python, Pandas, NumPy, Matplotlib, Seaborn</td>
+      <td><img alt="Stars" src="https://img.shields.io/github/stars/ehab-17/agricluture_dataset_analysis?style=flat-square&labelColor=343b41"/></td>
     </tr>
   </tbody>
 </table>
